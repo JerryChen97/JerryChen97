@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 378,
-      "merged": 430,
-      "reviewed": 1299,
+      "commits": 379,
+      "merged": 431,
+      "reviewed": 1303,
       "releases": 14
     },
     {
@@ -26,6 +26,14 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 6612437417,
+      "number": 10602,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Remove `CircuitGraph`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10602",
+      "merged_at": "2026-12-02T23:28:44Z"
+    },
     {
       "id": 6731281711,
       "number": 1464,
