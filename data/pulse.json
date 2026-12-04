@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 379,
-      "merged": 431,
-      "reviewed": 1303,
+      "commits": 383,
+      "merged": 435,
+      "reviewed": 1307,
       "releases": 14
     },
     {
@@ -26,6 +26,38 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 6779475687,
+      "number": 10674,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Keep QNode static arguments static under capture transforms",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10674",
+      "merged_at": "2026-12-04T16:59:42Z"
+    },
+    {
+      "id": 6778566982,
+      "number": 3545,
+      "repo": "PennyLaneAI/catalyst",
+      "title": "Use work stealing in Catalyst frontend CI",
+      "url": "https://github.com/PennyLaneAI/catalyst/pull/3545",
+      "merged_at": "2026-12-04T15:25:19Z"
+    },
+    {
+      "id": 6447918539,
+      "number": 10549,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "[CI] Catalyst Tests CI work-stealing scheduling",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10549",
+      "merged_at": "2026-12-03T20:23:52Z"
+    },
+    {
+      "id": 6450020274,
+      "number": 3493,
+      "repo": "PennyLaneAI/catalyst",
+      "title": "Replace Autograd test references with JAX and NumPy",
+      "url": "https://github.com/PennyLaneAI/catalyst/pull/3493",
+      "merged_at": "2026-12-03T17:06:32Z"
+    },
     {
       "id": 6612437417,
       "number": 10602,
