@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 383,
-      "merged": 435,
-      "reviewed": 1307,
+      "commits": 385,
+      "merged": 437,
+      "reviewed": 1308,
       "releases": 14
     },
     {
@@ -19,13 +19,45 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 265,
-      "merged": 27,
+      "commits": 266,
+      "merged": 29,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6814358366,
+      "number": 1,
+      "repo": "JerryChen97/parity",
+      "title": "Add three-colour views: stripes and jumps",
+      "url": "https://github.com/JerryChen97/parity/pull/1",
+      "merged_at": "2026-12-05T17:01:08Z"
+    },
+    {
+      "id": 6814505576,
+      "number": 2,
+      "repo": "JerryChen97/parity",
+      "title": "Add PR previews and deploy-on-merge workflows",
+      "url": "https://github.com/JerryChen97/parity/pull/2",
+      "merged_at": "2026-12-05T17:00:24Z"
+    },
+    {
+      "id": 6729298967,
+      "number": 10640,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Remove `qp.specs`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10640",
+      "merged_at": "2026-12-04T19:51:23Z"
+    },
+    {
+      "id": 6771719793,
+      "number": 1466,
+      "repo": "PennyLaneAI/pennylane-lightning",
+      "title": "Remove qp.numpy usage from Lightning tests and examples",
+      "url": "https://github.com/PennyLaneAI/pennylane-lightning/pull/1466",
+      "merged_at": "2026-12-04T18:29:25Z"
+    },
     {
       "id": 6779475687,
       "number": 10674,
@@ -3833,6 +3865,7 @@
     "JerryChen97/KitaevLadder",
     "JerryChen97/Lattices",
     "JerryChen97/MAGMABuilder",
+    "JerryChen97/parity",
     "JerryChen97/solo-learn",
     "JerryChen97/speed-reader",
     "PennyLaneAI/catalyst",
