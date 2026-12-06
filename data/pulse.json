@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,45 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 266,
-      "merged": 29,
+      "commits": 270,
+      "merged": 33,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6823142966,
+      "number": 4,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "Add builder rules (CLAUDE.md) and a PR template for parallel work",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/4",
+      "merged_at": "2026-12-06T15:50:29Z"
+    },
+    {
+      "id": 6822247584,
+      "number": 3,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "Add the 冷江 rule set (3 players, 20 cards, 15 hu) and a rule-set picker",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/3",
+      "merged_at": "2026-12-06T15:43:38Z"
+    },
+    {
+      "id": 6821773235,
+      "number": 2,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "Portrait phone layout (v0.1)",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/2",
+      "merged_at": "2026-12-06T05:30:40Z"
+    },
+    {
+      "id": 6812686486,
+      "number": 1,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "Add playable Qidong liuhuqiang game",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/1",
+      "merged_at": "2026-12-06T01:08:43Z"
+    },
     {
       "id": 6814358366,
       "number": 1,
@@ -3864,6 +3896,7 @@
     "JerryChen97/JerryChen97",
     "JerryChen97/KitaevLadder",
     "JerryChen97/Lattices",
+    "JerryChen97/liuhuqiang",
     "JerryChen97/MAGMABuilder",
     "JerryChen97/parity",
     "JerryChen97/solo-learn",
