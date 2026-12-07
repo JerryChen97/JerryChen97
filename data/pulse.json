@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
       "commits": 385,
-      "merged": 437,
+      "merged": 438,
       "reviewed": 1308,
       "releases": 14
     },
@@ -19,13 +19,213 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 270,
-      "merged": 33,
+      "commits": 295,
+      "merged": 57,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6855519495,
+      "number": 29,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "祁东六胡抢：名堂和囤×番算分（RL-28）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/29",
+      "merged_at": "2026-12-07T22:02:03Z"
+    },
+    {
+      "id": 6854597069,
+      "number": 28,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试加固：补上 #22–#27 审查留下的测试缺口（B-66）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/28",
+      "merged_at": "2026-12-07T20:31:12Z"
+    },
+    {
+      "id": 6853511116,
+      "number": 27,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "问吃时把吃法摆出来（一种吃法画牌组、标手牌；多种写明有几种）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/27",
+      "merged_at": "2026-12-07T19:03:05Z"
+    },
+    {
+      "id": 6851462056,
+      "number": 25,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "电脑出牌速度：慢、中、快三档，默认“中”，记住选择",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/25",
+      "merged_at": "2026-12-07T18:19:09Z"
+    },
+    {
+      "id": 6850082994,
+      "number": 24,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江：30 胡的名堂改叫“大卡胡”，钉住朋友 2026-12-07 的 10 个算例（RL-27）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/24",
+      "merged_at": "2026-12-07T18:03:23Z"
+    },
+    {
+      "id": 6852353960,
+      "number": 26,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "浏览器测试不再依赖外网字体，加看门狗；CI 矩阵小改（B-65）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/26",
+      "merged_at": "2026-12-07T18:03:14Z"
+    },
+    {
+      "id": 6849228165,
+      "number": 23,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：问吃碰时说明这张为什么胡不了（B-48），开局页焦点环不被切（B-56）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/23",
+      "merged_at": "2026-12-07T17:48:34Z"
+    },
+    {
+      "id": 6849027159,
+      "number": 21,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "教程文字四处说准，补六处按步的检查，RL-26 标注（B-60、B-61、B-62）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/21",
+      "merged_at": "2026-12-07T17:48:31Z"
+    },
+    {
+      "id": 6849218733,
+      "number": 22,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试加固 2：桌面版扇形压牌、少列扇形的旁列上限、ONLY 拼错报错、冷江听牌手摆局面 (B-64)",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/22",
+      "merged_at": "2026-12-07T17:01:02Z"
+    },
+    {
+      "id": 6848976263,
+      "number": 3558,
+      "repo": "PennyLaneAI/catalyst",
+      "title": "Replace removed qp.specs calls",
+      "url": "https://github.com/PennyLaneAI/catalyst/pull/3558",
+      "merged_at": "2026-12-07T15:47:33Z"
+    },
+    {
+      "id": 6848157428,
+      "number": 20,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：四个浏览器脚本拆成并行任务，PR 等待约 20 分钟降到约 11 分钟（B-63）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/20",
+      "merged_at": "2026-12-07T15:11:54Z"
+    },
+    {
+      "id": 6840787458,
+      "number": 19,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试加固：钉住默认值，补听牌、亮牌、砌牌的断言，加关掉标点挤压的几何检查（B-18、B-33、B-34、B-45、B-55）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/19",
+      "merged_at": "2026-12-07T10:03:54Z"
+    },
+    {
+      "id": 6840695772,
+      "number": 18,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "教程第 5、6 课和开局页开关那一步的文字小改，加上钉住这些话的测试（B-47、B-37）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/18",
+      "merged_at": "2026-12-07T08:55:42Z"
+    },
+    {
+      "id": 6837645538,
+      "number": 16,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "开局页加“跑牌自动进行”开关：关掉后跑由自己决定（B-49 / RL-25）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/16",
+      "merged_at": "2026-12-07T06:48:57Z"
+    },
+    {
+      "id": 6837463909,
+      "number": 15,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "开局页加放炮必胡、打明跑两个开关，默认值跟着所选玩法",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/15",
+      "merged_at": "2026-12-07T05:20:06Z"
+    },
+    {
+      "id": 6823413410,
+      "number": 5,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江字牌按放炮罚算：名堂、胡息累计、满 100 胡剥皮结算",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/5",
+      "merged_at": "2026-12-07T02:31:15Z"
+    },
+    {
+      "id": 6834875654,
+      "number": 14,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "新手教程第一层加第 5、6 课（优先级和强制动作、容易踩的坑），补第 4 课审查的文字和测试缺口",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/14",
+      "merged_at": "2026-12-07T00:43:38Z"
+    },
+    {
+      "id": 6831578518,
+      "number": 9,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "Hand stacks: a loose card joins the stack it works with (砌牌), deep stacks lifted on phone",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/9",
+      "merged_at": "2026-12-06T23:14:14Z"
+    },
+    {
+      "id": 6833277006,
+      "number": 13,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "新手教程 PR-B1：第 4 课「亮出来的牌：吃、碰、偎、提、跑」和前三课的文字小改（T1/T5/T6）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/13",
+      "merged_at": "2026-12-06T22:37:54Z"
+    },
+    {
+      "id": 6833168405,
+      "number": 12,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "新手教程第二层：各地规则的差异（四课）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/12",
+      "merged_at": "2026-12-06T22:07:23Z"
+    },
+    {
+      "id": 6832535834,
+      "number": 11,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：三个动作升到 Node 24 版本，令牌设为只读",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/11",
+      "merged_at": "2026-12-06T20:42:58Z"
+    },
+    {
+      "id": 6831038791,
+      "number": 8,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "新手教程 PR-A：教学层 + 开局页入口 + 第一层前三课（ui）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/8",
+      "merged_at": "2026-12-06T20:18:45Z"
+    },
+    {
+      "id": 6832146291,
+      "number": 10,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI: engine, Chromium and WebKit checks as three parallel jobs, 30 minute limit",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/10",
+      "merged_at": "2026-12-06T20:08:54Z"
+    },
+    {
+      "id": 6826710668,
+      "number": 6,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "听牌提示：听哪几张、每张还剩几张",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/6",
+      "merged_at": "2026-12-06T19:21:04Z"
+    },
+    {
+      "id": 6830868497,
+      "number": 7,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "Display fixes: cover own 偎/提, say 自摸 on the result page, gold 庄 chip for the player (ui)",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/7",
+      "merged_at": "2026-12-06T18:52:49Z"
+    },
     {
       "id": 6823142966,
       "number": 4,
