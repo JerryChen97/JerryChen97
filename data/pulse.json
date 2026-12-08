@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
       "commits": 385,
       "merged": 438,
-      "reviewed": 1308,
+      "reviewed": 1312,
       "releases": 14
     },
     {
@@ -19,18 +19,170 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 295,
-      "merged": 57,
+      "commits": 312,
+      "merged": 76,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
     {
+      "id": 6879368907,
+      "number": 51,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "README 重写，加手机竖屏演示动图",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/51",
+      "merged_at": "2026-12-08T21:24:15Z"
+    },
+    {
+      "id": 6878752022,
+      "number": 49,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "README 改成简短介绍，规则和开发说明移到 docs/",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/49",
+      "merged_at": "2026-12-08T19:02:24Z"
+    },
+    {
+      "id": 6878515453,
+      "number": 48,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：纯文档改动不跑全套检查",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/48",
+      "merged_at": "2026-12-08T18:49:14Z"
+    },
+    {
+      "id": 6878498477,
+      "number": 46,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "撤回 README 演示动图（#45）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/46",
+      "merged_at": "2026-12-08T18:47:36Z"
+    },
+    {
+      "id": 6877873481,
+      "number": 45,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "README 加功能演示动图",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/45",
+      "merged_at": "2026-12-08T18:42:23Z"
+    },
+    {
+      "id": 6874926360,
+      "number": 43,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "飞牌第二步：打出、翻出、发牌都飞，结果页翻醒",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/43",
+      "merged_at": "2026-12-08T17:55:28Z"
+    },
+    {
+      "id": 6875305012,
+      "number": 44,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "修 main 的 CI 红：WebKit 开局页焦点框、冷江底牌听牌检查、ui 测试拆三份",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/44",
+      "merged_at": "2026-12-08T16:57:00Z"
+    },
+    {
+      "id": 6867345065,
+      "number": 42,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "本地存档：自动保存、继续上次的牌局、存档管理",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/42",
+      "merged_at": "2026-12-08T15:24:46Z"
+    },
+    {
+      "id": 6867194392,
+      "number": 41,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江：放炮不胡罚 30、底牌免罚、黄牌庄家罚 10",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/41",
+      "merged_at": "2026-12-08T15:00:53Z"
+    },
+    {
+      "id": 6865216466,
+      "number": 40,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江里立直叫听牌；牌墩写成剩 N 张",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/40",
+      "merged_at": "2026-12-08T08:32:29Z"
+    },
+    {
+      "id": 6864227875,
+      "number": 39,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "一炮多响：开关，默认开",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/39",
+      "merged_at": "2026-12-08T08:08:23Z"
+    },
+    {
+      "id": 6862438375,
+      "number": 37,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "自动理牌开关和手动理牌",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/37",
+      "merged_at": "2026-12-08T07:33:32Z"
+    },
+    {
+      "id": 6863204176,
+      "number": 38,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "立直后默认自动胡，可点掉",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/38",
+      "merged_at": "2026-12-08T06:47:15Z"
+    },
+    {
+      "id": 6861966265,
+      "number": 36,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "飞牌动画：吃碰偎提跑、落弃牌、胡",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/36",
+      "merged_at": "2026-12-08T05:09:57Z"
+    },
+    {
+      "id": 6861085651,
+      "number": 35,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "能点的按钮和信息标签分开",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/35",
+      "merged_at": "2026-12-08T02:52:04Z"
+    },
+    {
+      "id": 6858959122,
+      "number": 34,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "结果页测试：天胡不叠自摸的偶发误报",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/34",
+      "merged_at": "2026-12-08T00:25:31Z"
+    },
+    {
+      "id": 6858444219,
+      "number": 32,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "立直按钮和桌上那张牌靠向出牌的人",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/32",
+      "merged_at": "2026-12-08T00:03:59Z"
+    },
+    {
+      "id": 6858525772,
+      "number": 33,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "教程：0 胡息的门子写出 0，并说明原因",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/33",
+      "merged_at": "2026-12-08T00:01:49Z"
+    },
+    {
+      "id": 6857982906,
+      "number": 31,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "开局页祁东算分那句收短",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/31",
+      "merged_at": "2026-12-07T23:28:42Z"
+    },
+    {
       "id": 6855519495,
       "number": 29,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "祁东六胡抢：名堂和囤×番算分（RL-28）",
+      "title": "祁东六胡抢：名堂和囤×番算分",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/29",
       "merged_at": "2026-12-07T22:02:03Z"
     },
@@ -38,7 +190,7 @@
       "id": 6854597069,
       "number": 28,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "测试加固：补上 #22–#27 审查留下的测试缺口（B-66）",
+      "title": "测试加固：补上 #22–#27 审查留下的测试缺口",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/28",
       "merged_at": "2026-12-07T20:31:12Z"
     },
@@ -62,7 +214,7 @@
       "id": 6850082994,
       "number": 24,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "冷江：30 胡的名堂改叫“大卡胡”，钉住朋友 2026-12-07 的 10 个算例（RL-27）",
+      "title": "冷江：30 胡的名堂改叫“大卡胡”，钉住朋友 2026-12-07 的 10 个算例",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/24",
       "merged_at": "2026-12-07T18:03:23Z"
     },
@@ -70,7 +222,7 @@
       "id": 6852353960,
       "number": 26,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "浏览器测试不再依赖外网字体，加看门狗；CI 矩阵小改（B-65）",
+      "title": "浏览器测试不再依赖外网字体，加看门狗；CI 矩阵小改",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/26",
       "merged_at": "2026-12-07T18:03:14Z"
     },
@@ -78,7 +230,7 @@
       "id": 6849228165,
       "number": 23,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "界面：问吃碰时说明这张为什么胡不了（B-48），开局页焦点环不被切（B-56）",
+      "title": "界面：问吃碰时说明这张为什么胡不了，开局页焦点环不被切",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/23",
       "merged_at": "2026-12-07T17:48:34Z"
     },
@@ -86,7 +238,7 @@
       "id": 6849027159,
       "number": 21,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "教程文字四处说准，补六处按步的检查，RL-26 标注（B-60、B-61、B-62）",
+      "title": "教程文字四处说准，补六处按步的检查",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/21",
       "merged_at": "2026-12-07T17:48:31Z"
     },
@@ -94,7 +246,7 @@
       "id": 6849218733,
       "number": 22,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "测试加固 2：桌面版扇形压牌、少列扇形的旁列上限、ONLY 拼错报错、冷江听牌手摆局面 (B-64)",
+      "title": "测试加固 2：桌面版扇形压牌、少列扇形的旁列上限、ONLY 拼错报错、冷江听牌手摆局面",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/22",
       "merged_at": "2026-12-07T17:01:02Z"
     },
@@ -110,7 +262,7 @@
       "id": 6848157428,
       "number": 20,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "CI：四个浏览器脚本拆成并行任务，PR 等待约 20 分钟降到约 11 分钟（B-63）",
+      "title": "CI：四个浏览器脚本拆成并行任务，PR 等待约 20 分钟降到约 11 分钟",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/20",
       "merged_at": "2026-12-07T15:11:54Z"
     },
@@ -118,7 +270,7 @@
       "id": 6840787458,
       "number": 19,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "测试加固：钉住默认值，补听牌、亮牌、砌牌的断言，加关掉标点挤压的几何检查（B-18、B-33、B-34、B-45、B-55）",
+      "title": "测试加固：钉住默认值，补听牌、亮牌、砌牌的断言，加关掉标点挤压的几何检查",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/19",
       "merged_at": "2026-12-07T10:03:54Z"
     },
@@ -126,7 +278,7 @@
       "id": 6840695772,
       "number": 18,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "教程第 5、6 课和开局页开关那一步的文字小改，加上钉住这些话的测试（B-47、B-37）",
+      "title": "教程第 5、6 课和开局页开关那一步的文字小改，加上钉住这些话的测试",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/18",
       "merged_at": "2026-12-07T08:55:42Z"
     },
@@ -134,7 +286,7 @@
       "id": 6837645538,
       "number": 16,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "开局页加“跑牌自动进行”开关：关掉后跑由自己决定（B-49 / RL-25）",
+      "title": "开局页加“跑牌自动进行”开关：关掉后跑由自己决定",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/16",
       "merged_at": "2026-12-07T06:48:57Z"
     },
