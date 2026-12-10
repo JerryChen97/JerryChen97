@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-10",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
       "commits": 385,
-      "merged": 438,
+      "merged": 439,
       "reviewed": 1312,
       "releases": 14
     },
@@ -19,13 +19,205 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 312,
-      "merged": 76,
+      "commits": 335,
+      "merged": 99,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6902626607,
+      "number": 74,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：补张时牌墩摸空黄牌、读档拒绝的几条分支",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/74",
+      "merged_at": "2026-12-09T18:51:30Z"
+    },
+    {
+      "id": 6902335468,
+      "number": 73,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：理牌、飞牌、听牌框的代码搬到各自文件",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/73",
+      "merged_at": "2026-12-09T18:42:33Z"
+    },
+    {
+      "id": 6900438805,
+      "number": 72,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：存档和立直的代码搬到 saves.js、lizhi.js",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/72",
+      "merged_at": "2026-12-09T16:47:42Z"
+    },
+    {
+      "id": 6857592617,
+      "number": 10696,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "[QA] Fix SignedOutMultiplier zero and modular-overflow results",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10696",
+      "merged_at": "2026-12-09T15:55:17Z"
+    },
+    {
+      "id": 6898484164,
+      "number": 71,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：听牌框“+N”那一格加检查",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/71",
+      "merged_at": "2026-12-09T15:17:43Z"
+    },
+    {
+      "id": 6897640145,
+      "number": 70,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：几个显示计算抽成纯函数（view.js）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/70",
+      "merged_at": "2026-12-09T14:53:12Z"
+    },
+    {
+      "id": 6896299138,
+      "number": 69,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：门面分组打到玩家出过牌为止",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/69",
+      "merged_at": "2026-12-09T13:37:30Z"
+    },
+    {
+      "id": 6896077186,
+      "number": 68,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：引擎检查拆成两个任务",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/68",
+      "merged_at": "2026-12-09T13:24:48Z"
+    },
+    {
+      "id": 6894496780,
+      "number": 67,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：浏览器测试门面 window.__app",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/67",
+      "merged_at": "2026-12-09T12:58:47Z"
+    },
+    {
+      "id": 6893156401,
+      "number": 66,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "检查：加只报真错的 lint 和引擎类型检查",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/66",
+      "merged_at": "2026-12-09T10:52:23Z"
+    },
+    {
+      "id": 6890996934,
+      "number": 64,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：公共测试工具 test/kit.js",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/64",
+      "merged_at": "2026-12-09T09:30:42Z"
+    },
+    {
+      "id": 6891302683,
+      "number": 65,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：飞牌检查只在字体真在加载时才等帧",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/65",
+      "merged_at": "2026-12-09T09:10:39Z"
+    },
+    {
+      "id": 6889991817,
+      "number": 63,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "引擎：重放对改过的记录更严格",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/63",
+      "merged_at": "2026-12-09T07:59:43Z"
+    },
+    {
+      "id": 6889726193,
+      "number": 62,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：WebKit 上另外三处偶发失败",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/62",
+      "merged_at": "2026-12-09T07:38:33Z"
+    },
+    {
+      "id": 6889090569,
+      "number": 61,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "引擎：注入随机源、记录回答，一局可以精确重放",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/61",
+      "merged_at": "2026-12-09T07:19:31Z"
+    },
+    {
+      "id": 6889058400,
+      "number": 60,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：飞牌胡结果页时机和起手 3 提两处偶发失败",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/60",
+      "merged_at": "2026-12-09T07:18:57Z"
+    },
+    {
+      "id": 6888485383,
+      "number": 59,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "换玩法：点第一下时顶栏按钮不再挪位，“保存并退出”放到顶栏下面",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/59",
+      "merged_at": "2026-12-09T06:33:13Z"
+    },
+    {
+      "id": 6886255419,
+      "number": 57,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "立直：一局刚结束、结果页还没出来时不再给立直按钮",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/57",
+      "merged_at": "2026-12-09T03:29:28Z"
+    },
+    {
+      "id": 6886327445,
+      "number": 58,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：开局页算分那句和起手 3 提那行加检查",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/58",
+      "merged_at": "2026-12-09T03:21:30Z"
+    },
+    {
+      "id": 6885819658,
+      "number": 56,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "存档：开新局时留下上一局，继续失败时说出来",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/56",
+      "merged_at": "2026-12-09T03:01:30Z"
+    },
+    {
+      "id": 6885720852,
+      "number": 55,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "存档测试：手动理牌那一步改用真正改变分摞的挪法",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/55",
+      "merged_at": "2026-12-09T02:39:32Z"
+    },
+    {
+      "id": 6884919070,
+      "number": 54,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江结算：取整按绝对值四舍五入，庄家第一张放炮算大炮，封顶可关",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/54",
+      "merged_at": "2026-12-09T01:57:19Z"
+    },
+    {
+      "id": 6882924917,
+      "number": 53,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江结算测试：流局后把胡息重置回 99",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/53",
+      "merged_at": "2026-12-09T00:44:50Z"
+    },
+    {
+      "id": 6882172436,
+      "number": 52,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "注释和文档去掉内部编号与规则来源的个人信息",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/52",
+      "merged_at": "2026-12-08T22:34:09Z"
+    },
     {
       "id": 6879368907,
       "number": 51,
@@ -190,7 +382,7 @@
       "id": 6854597069,
       "number": 28,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "测试加固：补上 #22–#27 审查留下的测试缺口",
+      "title": "测试加固：补上 #22–#27 的测试缺口",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/28",
       "merged_at": "2026-12-07T20:31:12Z"
     },
@@ -214,7 +406,7 @@
       "id": 6850082994,
       "number": 24,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "冷江：30 胡的名堂改叫“大卡胡”，钉住朋友 2026-12-07 的 10 个算例",
+      "title": "冷江：30 胡的名堂改叫“大卡胡”，钉住 10 个算例",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/24",
       "merged_at": "2026-12-07T18:03:23Z"
     },
@@ -310,7 +502,7 @@
       "id": 6834875654,
       "number": 14,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "新手教程第一层加第 5、6 课（优先级和强制动作、容易踩的坑），补第 4 课审查的文字和测试缺口",
+      "title": "新手教程第一层加第 5、6 课（优先级和强制动作、容易踩的坑），补第 4 课的文字和测试缺口",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/14",
       "merged_at": "2026-12-07T00:43:38Z"
     },
@@ -326,7 +518,7 @@
       "id": 6833277006,
       "number": 13,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "新手教程 PR-B1：第 4 课「亮出来的牌：吃、碰、偎、提、跑」和前三课的文字小改（T1/T5/T6）",
+      "title": "新手教程：第 4 课「亮出来的牌：吃、碰、偎、提、跑」和前三课的文字小改",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/13",
       "merged_at": "2026-12-06T22:37:54Z"
     },
@@ -350,7 +542,7 @@
       "id": 6831038791,
       "number": 8,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "新手教程 PR-A：教学层 + 开局页入口 + 第一层前三课（ui）",
+      "title": "新手教程：教学层 + 开局页入口 + 第一层前三课（ui）",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/8",
       "merged_at": "2026-12-06T20:18:45Z"
     },
@@ -382,7 +574,7 @@
       "id": 6823142966,
       "number": 4,
       "repo": "JerryChen97/liuhuqiang",
-      "title": "Add builder rules (CLAUDE.md) and a PR template for parallel work",
+      "title": "Add contributor rules (CLAUDE.md) and a PR template",
       "url": "https://github.com/JerryChen97/liuhuqiang/pull/4",
       "merged_at": "2026-12-06T15:50:29Z"
     },
