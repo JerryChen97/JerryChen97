@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
       "commits": 385,
-      "merged": 439,
+      "merged": 443,
       "reviewed": 1312,
       "releases": 14
     },
@@ -26,6 +26,38 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 6929664156,
+      "number": 10754,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "[sc-140089] Fix floor_log2 edge cases",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10754",
+      "merged_at": "2026-12-10T20:40:05Z"
+    },
+    {
+      "id": 6855407459,
+      "number": 10694,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "[QA] Fix API documentation issues found in PL2 QA",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10694",
+      "merged_at": "2026-12-10T17:33:46Z"
+    },
+    {
+      "id": 6910990419,
+      "number": 10742,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Restore `arr` keyword for NumPy `qp.math.delete`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10742",
+      "merged_at": "2026-12-10T16:24:27Z"
+    },
+    {
+      "id": 6904543936,
+      "number": 3582,
+      "repo": "PennyLaneAI/catalyst",
+      "title": "Look up decomposition rules for operator instances",
+      "url": "https://github.com/PennyLaneAI/catalyst/pull/3582",
+      "merged_at": "2026-12-10T02:46:08Z"
+    },
     {
       "id": 6902626607,
       "number": 74,
