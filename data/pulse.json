@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,29 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 335,
-      "merged": 99,
+      "commits": 337,
+      "merged": 101,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6956649364,
+      "number": 96,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：Chromium 的浏览器检查切成十个更短的任务，加一个查分片表不漏不重的检查",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/96",
+      "merged_at": "2026-12-12T00:20:37Z"
+    },
+    {
+      "id": 6956649075,
+      "number": 95,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "贡献说明：小改动不再在本地先跑一遍检查，直接让 CI 跑",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/95",
+      "merged_at": "2026-12-11T23:58:11Z"
+    },
     {
       "id": 6929664156,
       "number": 10754,
