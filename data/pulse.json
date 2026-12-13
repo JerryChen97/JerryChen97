@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,21 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 337,
-      "merged": 101,
+      "commits": 338,
+      "merged": 102,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6973670719,
+      "number": 102,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：国际版牌面（小字 1–10、大字罗马数字 I–X），开始页可选，默认仍是汉字",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/102",
+      "merged_at": "2026-12-13T01:10:29Z"
+    },
     {
       "id": 6956649364,
       "number": 96,
