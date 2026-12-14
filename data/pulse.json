@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,77 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 338,
-      "merged": 102,
+      "commits": 346,
+      "merged": 110,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6978183774,
+      "number": 110,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "规则：祁东加两立直，2 番",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/110",
+      "merged_at": "2026-12-13T09:04:11Z"
+    },
+    {
+      "id": 6978015760,
+      "number": 109,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：理牌整局检查在直接偎、提的翻牌那一刻不查标签",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/109",
+      "merged_at": "2026-12-13T08:55:33Z"
+    },
+    {
+      "id": 6977891371,
+      "number": 108,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "规则：祁东加未听罚福，黄牌时没听牌的给每家听牌的各 1 分",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/108",
+      "merged_at": "2026-12-13T08:42:37Z"
+    },
+    {
+      "id": 6977678619,
+      "number": 107,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "规则：祁东加全大、全小两个名堂，各 3 番",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/107",
+      "merged_at": "2026-12-13T08:11:36Z"
+    },
+    {
+      "id": 6977256987,
+      "number": 105,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：翻出自己必须偎、提的牌不再先摆到桌上停一下",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/105",
+      "merged_at": "2026-12-13T08:02:25Z"
+    },
+    {
+      "id": 6977257133,
+      "number": 106,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：亮出的一句话里给吃来的那张牌描金边",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/106",
+      "merged_at": "2026-12-13T07:26:13Z"
+    },
+    {
+      "id": 6977256833,
+      "number": 104,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：立直中自动过、自动胡不再多停一下",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/104",
+      "merged_at": "2026-12-13T07:25:47Z"
+    },
+    {
+      "id": 6976673794,
+      "number": 103,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：亮牌标签写成“碰 3胡”，数字牌面下不会被看成点数",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/103",
+      "merged_at": "2026-12-13T06:19:30Z"
+    },
     {
       "id": 6973670719,
       "number": 102,
