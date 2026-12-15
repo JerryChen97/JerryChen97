@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
       "commits": 385,
       "merged": 443,
-      "reviewed": 1312,
+      "reviewed": 1317,
       "releases": 14
     },
     {
@@ -19,13 +19,45 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 346,
-      "merged": 110,
+      "commits": 350,
+      "merged": 114,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6993580724,
+      "number": 115,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "规则：祁东加碰碰胡名堂，3 番",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/115",
+      "merged_at": "2026-12-14T06:35:36Z"
+    },
+    {
+      "id": 6989937029,
+      "number": 113,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：未听罚福改成未听罚符，教程补醒牌和剥皮的取整",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/113",
+      "merged_at": "2026-12-14T01:34:21Z"
+    },
+    {
+      "id": 6989918755,
+      "number": 112,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "规则文档：和引擎对齐，未听罚福改成未听罚符",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/112",
+      "merged_at": "2026-12-14T01:27:36Z"
+    },
+    {
+      "id": 6989679367,
+      "number": 111,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：电脑出牌时按住的按钮被重画换掉，松手照样算一次（立直、速度等）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/111",
+      "merged_at": "2026-12-14T01:13:48Z"
+    },
     {
       "id": 6978183774,
       "number": 110,
