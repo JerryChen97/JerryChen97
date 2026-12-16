@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 385,
-      "merged": 443,
-      "reviewed": 1317,
+      "commits": 387,
+      "merged": 445,
+      "reviewed": 1318,
       "releases": 14
     },
     {
@@ -19,13 +19,37 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 350,
-      "merged": 114,
+      "commits": 351,
+      "merged": 115,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6950434485,
+      "number": 3593,
+      "repo": "PennyLaneAI/catalyst",
+      "title": "Remove remaining pennylane.numpy uses from tests",
+      "url": "https://github.com/PennyLaneAI/catalyst/pull/3593",
+      "merged_at": "2026-12-15T20:48:10Z"
+    },
+    {
+      "id": 6989971349,
+      "number": 114,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：重画只改变了的部分，按钮在电脑出牌时一直是同一个节点",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/114",
+      "merged_at": "2026-12-15T20:00:30Z"
+    },
+    {
+      "id": 7005456045,
+      "number": 10769,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Fix `short_name` access in device test suite skip helpers",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10769",
+      "merged_at": "2026-12-15T17:47:34Z"
+    },
     {
       "id": 6993580724,
       "number": 115,
