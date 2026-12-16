@@ -5,8 +5,8 @@
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 387,
-      "merged": 445,
+      "commits": 388,
+      "merged": 446,
       "reviewed": 1318,
       "releases": 14
     },
@@ -26,6 +26,14 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 6951957601,
+      "number": 10759,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Remove backprop support from `LegacyDeviceFacade`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10759",
+      "merged_at": "2026-12-16T18:09:22Z"
+    },
     {
       "id": 6950434485,
       "number": 3593,
