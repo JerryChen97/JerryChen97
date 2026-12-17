@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 388,
-      "merged": 446,
-      "reviewed": 1318,
+      "commits": 392,
+      "merged": 450,
+      "reviewed": 1319,
       "releases": 14
     },
     {
@@ -19,13 +19,69 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 351,
-      "merged": 115,
+      "commits": 354,
+      "merged": 118,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 6723474008,
+      "number": 10633,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Remove `pennylane.numpy`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10633",
+      "merged_at": "2026-12-17T03:38:06Z"
+    },
+    {
+      "id": 7065859203,
+      "number": 119,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：按下和问题出来在同一毫秒时，这一下也不算回答问题",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/119",
+      "merged_at": "2026-12-17T03:32:46Z"
+    },
+    {
+      "id": 7065170959,
+      "number": 118,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "规则：庄家起手两个提、不用先打牌时也记两立直的听牌",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/118",
+      "merged_at": "2026-12-17T03:32:39Z"
+    },
+    {
+      "id": 7065169893,
+      "number": 117,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：sim、hucheck、flow 的随机数改用打印出来的种子，失败可以原样重跑",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/117",
+      "merged_at": "2026-12-17T03:32:33Z"
+    },
+    {
+      "id": 7058514949,
+      "number": 10813,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Update `rng_salt` to `v2.0.0`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10813",
+      "merged_at": "2026-12-17T02:49:21Z"
+    },
+    {
+      "id": 6449965339,
+      "number": 10551,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Remove the Autograd interface",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10551",
+      "merged_at": "2026-12-17T02:39:12Z"
+    },
+    {
+      "id": 7014676544,
+      "number": 10774,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "ci: run pennylane2 doctests in parallel with pytest-xdist",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10774",
+      "merged_at": "2026-12-16T23:27:19Z"
+    },
     {
       "id": 6951957601,
       "number": 10759,
