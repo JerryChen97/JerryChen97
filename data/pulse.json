@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 392,
-      "merged": 450,
-      "reviewed": 1319,
+      "commits": 393,
+      "merged": 451,
+      "reviewed": 1321,
       "releases": 14
     },
     {
@@ -26,6 +26,14 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 7084441590,
+      "number": 10814,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Fix missing eigenvalues for batched exponents in Pow and Pow2",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10814",
+      "merged_at": "2026-12-17T21:08:39Z"
+    },
     {
       "id": 6723474008,
       "number": 10633,
