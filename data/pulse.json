@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,21 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 372,
-      "merged": 118,
+      "commits": 373,
+      "merged": 119,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7127042255,
+      "number": 120,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：理牌标签检查按自己打出的牌落定的位置来算，不按飞到半路的位置",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/120",
+      "merged_at": "2026-12-20T07:58:56Z"
+    },
     {
       "id": 7084441590,
       "number": 10814,
