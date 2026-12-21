@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,61 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 373,
-      "merged": 119,
+      "commits": 379,
+      "merged": 125,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7133180786,
+      "number": 121,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "教程：选了数字牌面时，课文里的牌名也写成 1–10 / I–X",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/121",
+      "merged_at": "2026-12-21T01:45:48Z"
+    },
+    {
+      "id": 7133297359,
+      "number": 124,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：改了页面的 PR 另跑 WebKit 的几何检查，分档有手写预期的检查",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/124",
+      "merged_at": "2026-12-21T01:05:09Z"
+    },
+    {
+      "id": 7133285657,
+      "number": 123,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：推 main 的运行被下一次推 main 取消，连着合并时 PR 不用排队",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/123",
+      "merged_at": "2026-12-21T00:48:32Z"
+    },
+    {
+      "id": 7133374494,
+      "number": 127,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：名堂表加规则编号，用例带编号，test/rule-ids.js 查每个编号都有用例",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/127",
+      "merged_at": "2026-12-21T00:31:23Z"
+    },
+    {
+      "id": 7133351248,
+      "number": 126,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：flow.js 和 sim.js 的独立算分合成一份 test/score-spec.js",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/126",
+      "merged_at": "2026-12-21T00:18:31Z"
+    },
+    {
+      "id": 7133262309,
+      "number": 122,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：multihu.js 和 lj-penalty.js 在快速检查里只打十分之一的整局，用自己的一套哈希",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/122",
+      "merged_at": "2026-12-21T00:15:52Z"
+    },
     {
       "id": 7127042255,
       "number": 120,
