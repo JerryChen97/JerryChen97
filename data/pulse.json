@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,29 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 379,
-      "merged": 125,
+      "commits": 381,
+      "merged": 127,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7196788850,
+      "number": 129,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "教程：祁东课写进未听罚符",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/129",
+      "merged_at": "2026-12-22T21:07:36Z"
+    },
+    {
+      "id": 7195946651,
+      "number": 128,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：冷江比赛结算检查用固定种子发牌，按每一局数步数",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/128",
+      "merged_at": "2026-12-22T20:27:45Z"
+    },
     {
       "id": 7133180786,
       "number": 121,
