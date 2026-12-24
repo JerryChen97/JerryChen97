@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 393,
-      "merged": 451,
-      "reviewed": 1323,
+      "commits": 395,
+      "merged": 453,
+      "reviewed": 1328,
       "releases": 14
     },
     {
@@ -26,6 +26,22 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 6477240311,
+      "number": 10559,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Bump Black pre-commit hook to 26.10.1",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10559",
+      "merged_at": "2026-12-24T16:26:41Z"
+    },
+    {
+      "id": 7084018947,
+      "number": 741,
+      "repo": "PennyLaneAI/pennylane-qiskit",
+      "title": "Use JAX for differentiable Qiskit parameter expressions",
+      "url": "https://github.com/PennyLaneAI/pennylane-qiskit/pull/741",
+      "merged_at": "2026-12-24T15:07:43Z"
+    },
     {
       "id": 7196788850,
       "number": 129,
