@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,21 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 381,
-      "merged": 127,
+      "commits": 382,
+      "merged": 128,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7261757957,
+      "number": 131,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "CI：截图上传失败不再让运行变红，完整档的 flow.js 单列一个任务，文档写准同时跑的任务数",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/131",
+      "merged_at": "2026-12-25T03:19:16Z"
+    },
     {
       "id": 6477240311,
       "number": 10559,
