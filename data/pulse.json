@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,93 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 382,
-      "merged": 128,
+      "commits": 390,
+      "merged": 138,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7238557920,
+      "number": 130,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "电脑：打牌时防放炮",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/130",
+      "merged_at": "2026-12-26T23:05:06Z"
+    },
+    {
+      "id": 7283841108,
+      "number": 135,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：手机竖屏上，桌上的牌和出牌那家连成一块，自己的牌放到手牌上面",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/135",
+      "merged_at": "2026-12-26T22:59:58Z"
+    },
+    {
+      "id": 7284124364,
+      "number": 139,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "手机横屏：对手分坐左右和上方，自己的手牌在下方中间",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/139",
+      "merged_at": "2026-12-26T22:59:56Z"
+    },
+    {
+      "id": 7261973623,
+      "number": 133,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：固定文字缩放比例，微信调大字号时字不会挤出框（iPhone）",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/133",
+      "merged_at": "2026-12-26T22:56:16Z"
+    },
+    {
+      "id": 7261968744,
+      "number": 132,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "界面：结果页出来之前按下的手指，抬起时不再误点“下一局”",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/132",
+      "merged_at": "2026-12-26T22:49:25Z"
+    },
+    {
+      "id": 7262140245,
+      "number": 134,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江：最后一张只问胡，翻出的牌不胡不算过胡，放炮扣足，天胡带名堂算 200",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/134",
+      "merged_at": "2026-12-26T22:38:30Z"
+    },
+    {
+      "id": 7283876426,
+      "number": 136,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江：打明跑默认打开，打出别人偎过的牌后不能再吃、碰",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/136",
+      "merged_at": "2026-12-26T22:38:30Z"
+    },
+    {
+      "id": 7284032838,
+      "number": 137,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江：起手两提或更多，庄家也补牌，补到就胡算天胡",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/137",
+      "merged_at": "2026-12-26T22:38:30Z"
+    },
+    {
+      "id": 7284112934,
+      "number": 138,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "冷江：放炮封顶可选 100 或 200，地胡跟着同一个数",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/138",
+      "merged_at": "2026-12-26T22:38:28Z"
+    },
+    {
+      "id": 7285216033,
+      "number": 140,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "测试：速度按钮的检查，牌局停在你打牌的地方再点",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/140",
+      "merged_at": "2026-12-26T22:30:44Z"
+    },
     {
       "id": 7261757957,
       "number": 131,
