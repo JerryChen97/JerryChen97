@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 395,
-      "merged": 453,
+      "commits": 396,
+      "merged": 454,
       "reviewed": 1328,
       "releases": 14
     },
@@ -19,13 +19,37 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 390,
-      "merged": 138,
+      "commits": 393,
+      "merged": 140,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7261835640,
+      "number": 4,
+      "repo": "JerryChen97/parity",
+      "title": "Add levels: smaller boards and different starting holes",
+      "url": "https://github.com/JerryChen97/parity/pull/4",
+      "merged_at": "2026-12-29T22:12:58Z"
+    },
+    {
+      "id": 7367725902,
+      "number": 142,
+      "repo": "JerryChen97/liuhuqiang",
+      "title": "电脑：开始页可选难度，简单、普通、困难",
+      "url": "https://github.com/JerryChen97/liuhuqiang/pull/142",
+      "merged_at": "2026-12-29T19:58:05Z"
+    },
+    {
+      "id": 7365494803,
+      "number": 10877,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Remove `qp.math.grad` and `qp.math.jacobian`",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10877",
+      "merged_at": "2026-12-29T18:43:47Z"
+    },
     {
       "id": 7238557920,
       "number": 130,
