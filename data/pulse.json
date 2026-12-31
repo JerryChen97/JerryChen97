@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "user": "JerryChen97",
   "groups": [
     {
       "owner": "PennyLaneAI",
-      "commits": 396,
-      "merged": 454,
+      "commits": 397,
+      "merged": 455,
       "reviewed": 1328,
       "releases": 14
     },
@@ -26,6 +26,14 @@
     }
   ],
   "merged_prs": [
+    {
+      "id": 7389015897,
+      "number": 10887,
+      "repo": "PennyLaneAI/pennylane",
+      "title": "Port `FermionicSingleExcitation` and `FermionicDoubleExcitation` to Operator2",
+      "url": "https://github.com/PennyLaneAI/pennylane/pull/10887",
+      "merged_at": "2026-12-31T17:07:27Z"
+    },
     {
       "id": 7261835640,
       "number": 4,
