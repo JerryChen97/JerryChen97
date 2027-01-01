@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "user": "JerryChen97",
   "groups": [
     {
@@ -19,13 +19,29 @@
     },
     {
       "owner": "JerryChen97",
-      "commits": 393,
-      "merged": 140,
+      "commits": 395,
+      "merged": 142,
       "reviewed": 0,
       "releases": 0
     }
   ],
   "merged_prs": [
+    {
+      "id": 7422984343,
+      "number": 6,
+      "repo": "JerryChen97/parity",
+      "title": "Say how many times to undo after a dead end",
+      "url": "https://github.com/JerryChen97/parity/pull/6",
+      "merged_at": "2027-01-01T03:09:12Z"
+    },
+    {
+      "id": 7420511912,
+      "number": 5,
+      "repo": "JerryChen97/parity",
+      "title": "Show a clear dead end when no jump is left",
+      "url": "https://github.com/JerryChen97/parity/pull/5",
+      "merged_at": "2026-12-31T23:44:39Z"
+    },
     {
       "id": 7389015897,
       "number": 10887,
